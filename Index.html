@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avimnature - Oyster Mushroom</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+    background: linear-gradient(rgba(255,255,255,0.75), rgba(255,255,255,0.75)),
+                url("mushroom image.png") no-repeat center center fixed;
+    background-size:cover;
+    position:relative;
+    animation:fadeIn 1.5s ease-in-out;
+}
+
+/* Fade */
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+/* Glowing Badges */
+.badge{
+    position:absolute;
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    background:#1b5e20;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font-weight:700;
+    font-size:16px;
+    padding:15px;
+    animation:float 3s ease-in-out infinite, glow 2s infinite alternate;
+    z-index:10;
+}
+
+.badge1{top:40px;left:40px;}
+.badge2{top:40px;right:40px;background:#d32f2f;}
+
+@keyframes glow{
+    from{box-shadow:0 0 10px #4caf50;}
+    to{box-shadow:0 0 25px #4caf50, 0 0 40px #4caf50;}
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+/* Wrapper */
+.wrapper{
+    width:95%;
+    max-width:1300px;
+    margin:auto;
+    padding:30px 0;
+    position:relative;
+}
+
+/* Header */
+header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+header h1{
+    font-size:60px;
+    color:#e60000;
+    font-weight:800;
+    text-shadow:2px 2px 0 #fff;
+}
+
+header h2{
+    display:inline-block;
+    margin-top:15px;
+    background:#1b5e20;
+    color:white;
+    padding:12px 40px;
+    border-radius:50px;
+    font-size:24px;
+}
+
+/* Center Mushroom */
+.center-image{
+    position:absolute;
+    top:55%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    width:320px;
+    animation:float 4s ease-in-out infinite;
+    z-index:1;
+}
+
+/* Layout */
+.container{
+    display:flex;
+    justify-content:space-between;
+    gap:50px;
+    position:relative;
+    z-index:2;
+}
+
+.section{
+    width:50%;
+}
+
+.section h3{
+    background:#1b5e20;
+    color:white;
+    padding:12px 20px;
+    font-size:20px;
+    border-radius:5px;
+    margin-bottom:20px;
+}
+
+/* Benefits Hover Animation */
+ul{
+    list-style:none;
+}
+
+ul li{
+    padding:12px 0;
+    font-size:20px;
+    font-weight:500;
+    transition:all 0.3s ease;
+    cursor:pointer;
+}
+
+ul li::before{
+    content:"➤ ";
+    color:#1b5e20;
+    font-weight:bold;
+}
+
+ul li:hover{
+    transform:translateX(10px);
+    color:#1b5e20;
+}
+
+/* Price Box */
+.price-box{
+    margin-top:20px;
+    background:#fff;
+    padding:15px;
+    border-radius:10px;
+    width:260px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.price-box p{
+    font-size:18px;
+    color:#d32f2f;
+    margin-bottom:5px;
+}
+
+/* Footer */
+footer{
+    margin-top:80px;
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:22px;
+}
+
+/* WhatsApp Button */
+.whatsapp-btn{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    background:#25D366;
+    color:white;
+    font-size:22px;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    animation:pulse 2s infinite;
+    z-index:100;
+}
+
+@keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,0.6);}
+    70%{box-shadow:0 0 0 15px rgba(37,211,102,0);}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}
+}
+
+/* Responsive */
+@media(max-width:900px){
+
+    .center-image{
+        position:relative;
+        top:auto;
+        left:auto;
+        transform:none;
+        width:220px;
+        display:block;
+        margin:20px auto;
+    }
+
+    .container{
+        flex-direction:column;
+    }
+
+    .section{
+        width:100%;
+    }
+
+    header h1{
+        font-size:35px;
+    }
+
+    header h2{
+        font-size:18px;
+    }
+
+    ul li{
+        font-size:17px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Glowing Badges -->
+<div class="badge badge1">100%<br>Natural</div>
+<div class="badge badge2">100%<br>Organic</div>
+
+<div class="wrapper">
+
+<header>
+    <h1>Avimnature.com</h1>
+    <h2>Oyster Mushroom</h2>
+</header>
+
+
+
+<div class="container">
+
+    <div class="section">
+        <h3>NUTRITIONAL BENEFITS</h3>
+        <ul>
+            <li>Low Calories</li>
+            <li>Fat Free</li>
+            <li>Cholesterol Free</li>
+            <li>Low Sodium</li>
+            <li>Chemical Free</li>
+        </ul>
+
+        <div class="price-box">
+            <p>Net Wt : 200 gm</p>
+            <p>MRP : Rs.90/-</p>
+            <p>Pkg. Date :</p>
+            <p style="font-size:14px;color:#333;">
+                Do not keep in refrigerator / Use within 3 Days
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3>HEALTH BENEFITS</h3>
+        <ul>
+            <li>Immune System Support</li>
+            <li>Controls High BP</li>
+            <li>Controls Blood Sugar Levels</li>
+            <li>Builds Strong Bones</li>
+            <li>Anti-inflammatory Properties</li>
+            <li>Anti-Cancer Properties</li>
+            <li>Protects Heart & Kidney</li>
+            <li>Versatile & Delicious</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    Avim Global Solution Pvt. Ltd |
+    Mob: 8088691247 / 9008962187
+</footer>
+
+</div>
+
+<!-- WhatsApp Order Button -->
+<a href="https://wa.me/918088691247" class="whatsapp-btn" target="_blank">
+    Order on WhatsApp
+</a>
+
+</body>
+</html>
+
+
+
+
+
